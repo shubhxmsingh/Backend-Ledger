@@ -21,6 +21,8 @@ const userSchema=new mongoose.Schema({
         match:[/^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/,"password formal should be valid"]
     }
     
+},{
+    timestamps:true
 })
 
 userSchema.pre("save",async function () {
